@@ -45,7 +45,12 @@ function replaceMeta(html, attribute, name, content) {
 const server = await createServer({
   root: projectRoot,
   configFile: path.join(projectRoot, 'vite.config.js'),
-  server: { middlewareMode: true },
+  server: {
+    middlewareMode: true,
+    watch: {
+      ignored: ['**/*'],
+    },
+  },
   appType: 'custom',
   logLevel: 'error',
   ssr: {
