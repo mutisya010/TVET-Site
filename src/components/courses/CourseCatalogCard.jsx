@@ -48,7 +48,7 @@ export default function CourseCatalogCard({ course, onViewDetails, onApplyNow })
 
         <View style={[styles.levelBadge, getLevelBadgeStyle()]}>
           <Text style={[styles.levelBadgeText, getLevelTextStyle()]}>
-            {course.knqfLevel || course.qualificationLevel}
+            {course.cbetLevel || course.knqfLevel || course.qualificationLevel}
           </Text>
         </View>
       </View>
@@ -70,7 +70,9 @@ export default function CourseCatalogCard({ course, onViewDetails, onApplyNow })
         <View style={styles.codeRow}>
           <Text style={styles.codeText}>Code: {course.code}</Text>
           <View style={styles.dotSeparator} />
-          <Text style={styles.examBoardText}>{course.examBoard}</Text>
+          <Text style={styles.examBoardText}>
+            {course.nitaGrade ? `${course.examBoard} • ${course.nitaGrade}` : course.examBoard}
+          </Text>
         </View>
       </View>
 

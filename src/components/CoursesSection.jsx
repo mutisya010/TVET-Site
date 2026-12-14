@@ -69,7 +69,7 @@ const categorySpotlights = {
     stats: [
       { label: 'NCA Standards', val: 'Site Supervision' },
       { label: 'Farming Practice', val: 'Greenhouse & Drip' },
-      { label: 'Certification', val: 'KNEC & CDACC' },
+      { label: 'Certification', val: 'TVET CDACC (CBET)' },
     ],
     highlight: 'Hands-on construction and climate-resilient dryland agricultural technologies',
   },

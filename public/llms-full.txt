@@ -1,0 +1,52 @@
+# Loima Technical and Vocational College — Full TVET CDACC / CBET Course Catalog
+
+Institution: Loima Technical and Vocational College (Loima TVC)
+Location: Lorugum Campus (~1.5 km off Lodwar-Uganda Road), Loima Sub-County, Turkana County, Kenya
+TVETA License: TVETA/PUBLIC/TVC/0005/2023
+CDACC Assessment Centre Code: 02300008
+Intakes: January, May, September
+Admissions Helpline & WhatsApp: +254 746 525 252
+Email: info@loima-tvc.ac.ke
+
+## KNQF Entry Requirements Summary (TVET CDACC CBET)
+- **Level 6 (Diploma, 3 Years)**: KCSE Mean Grade C- (Minus) or equivalent Level 5 pass.
+- **Level 5 (Certificate / Craft, 2 Years)**: KCSE Mean Grade D (Plain) or equivalent Level 4 pass.
+- **Level 4 (Artisan / Operations, 1 Year)**: KCPE Certificate or KCSE Open Entry.
+
+---
+
+## 1. Community Health
+- **Diploma in Community Health (CBET Level 6)** (`CHW6101`) — 3 Years | TVET CDACC | Entry: KCSE C- (Minus) with D+ in Biology/Biological Sciences | Focus: Community health diagnosis, epidemiology, MNCH, WASH, field practicum.
+- **Certificate in Community Health (CBET Level 5)** (`CHW5101`) — 2 Years | TVET CDACC | Entry: KCSE D (Plain) or Level 4 Pass | Focus: Community health mobilization, disease prevention, nutrition, home-based care.
+- **Community Health Services (CBET Level 4)** (`CHW4101`) — 1 Year | TVET CDACC | Entry: KCPE or KCSE Open Entry | Focus: First aid, household hygiene, safe water, community health promotion.
+
+## 2. Electrical & Solar
+- **Diploma in Electrical & Electronic Engineering (Power Option)** (`EEE6101`) — 3 Years | TVET CDACC | Entry: KCSE C- with D+ in Math & Physics.
+- **Craft Certificate in Electrical & Electronics Engineering** (`EEE5101`) — 2 Years | TVET CDACC | Entry: KCSE D (Plain) or Artisan Pass.
+- **Artisan in Electrical Installation & Solar PV** (`EEE4101`) — 1 Year | TVET CDACC / NITA | Entry: KCPE or KCSE Open Entry.
+
+## 3. Automotive & Mechanical
+- **Diploma in Automotive Engineering** (`AUT6104`) — 3 Years | TVET CDACC | Entry: KCSE C- with D+ in Math & Physics.
+- **Craft Certificate in Motor Vehicle Mechanics** (`AUT5104`) — 2 Years | TVET CDACC | Entry: KCSE D (Plain).
+- **Artisan in Welding & Fabrication** (`WLD4102`) — 1 Year | TVET CDACC / NITA | Entry: KCPE or KCSE Open Entry.
+
+## 4. Building & Civil
+- **Diploma in Building Technology & Civil Works** (`BLD6101`) — 3 Years | TVET CDACC | Entry: KCSE C- with D+ in Math & Physics.
+- **Craft Certificate in Building Technology / Masonry** (`BLD5101`) — 2 Years | TVET CDACC / NITA | Entry: KCSE D (Plain).
+- **Artisan in Plumbing and Pipe Fitting** (`PLB4101`) — 1 Year | TVET CDACC / NITA | Entry: KCPE or KCSE Open Entry.
+
+## 5. ICT & Business Studies
+- **Diploma in Information Communication Technology** (`ICT6101`) — 3 Years | TVET CDACC | Entry: KCSE C- (Minus).
+- **Craft Certificate in Information Technology** (`ICT5101`) — 2 Years | TVET CDACC | Entry: KCSE D (Plain).
+- **Diploma in Business Management & Accounting** (`BUS6101`) — 3 Years | TVET CDACC / KASNEB | Entry: KCSE C- (Minus).
+- **Craft Certificate in Business Management** (`BUS5101`) — 2 Years | TVET CDACC | Entry: KCSE D (Plain).
+
+## 6. Agriculture & Applied Sciences
+- **Diploma in Sustainable Agriculture & Extension** (`AGR6101`) — 3 Years | TVET CDACC | Entry: KCSE C- with D+ in Biology/Agriculture.
+- **Certificate in Agriculture & Extension Services** (`AGR5101`) — 2 Years | TVET CDACC | Entry: KCSE D (Plain).
+- **Artisan in Agribusiness & Greenhouse Tech** (`AGR4101`) — 1 Year | TVET CDACC / NITA | Entry: KCPE or KCSE Open Entry.
+
+## 7. Hospitality & Management
+- **Diploma in Food and Beverage Management** (`HSP6101`) — 3 Years | TVET CDACC | Entry: KCSE C- (Minus).
+- **Craft Certificate in Catering and Accommodation Operations** (`HSP5101`) — 2 Years | TVET CDACC | Entry: KCSE D (Plain).
+- **Artisan in Food & Beverage Production and Service** (`HSP4101`) — 1 Year | TVET CDACC / NITA | Entry: KCPE or KCSE Open Entry.

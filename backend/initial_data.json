@@ -14,7 +14,7 @@
     "whatsapp_number": "+254 746 525 252",
     "email_info": "info@loima-tvc.ac.ke",
     "email_principal": "principal@loima-tvc.ac.ke",
-    "physical_location": "Lorugum Campus (~1.5 km off Lodwar\u2013Uganda Road), Loima Sub-County, Turkana County",
+    "physical_location": "Lorugum Campus (~1.5 km off Lodwar–Uganda Road), Loima Sub-County, Turkana County",
     "po_box": "P.O. Box 123 - 30500, Lodwar, Kenya",
     "tveta_license_number": "TVETA/PUBLIC/TVC/0005/2023",
     "admissions_notice": "Intakes: January, May & September | Apply via KUCCPS or Campus Office in Lorugum"
@@ -62,7 +62,7 @@
       "category": "fees",
       "format": "PDF",
       "size": "280 KB",
-      "title": "Official Fee Structure \u2013 Government Sponsored (KUCCPS) 2026",
+      "title": "Official Fee Structure – Government Sponsored (KUCCPS) 2026",
       "description": "Capitation breakdowns, National Government scholarship allocations, and payable balances per academic term.",
       "date": "Feb 02, 2026",
       "downloadUrl": "#",
@@ -73,7 +73,7 @@
       "category": "fees",
       "format": "PDF",
       "size": "295 KB",
-      "title": "Official Fee Structure \u2013 Self-Sponsored Students 2026",
+      "title": "Official Fee Structure – Self-Sponsored Students 2026",
       "description": "Direct enrollment tuition tiers, activity charges, practical materials levies, and instalment plans.",
       "date": "Feb 02, 2026",
       "downloadUrl": "#",
@@ -107,7 +107,7 @@
       "format": "PDF",
       "size": "180 KB",
       "title": "Academic Year Calendar & Intake Schedule",
-      "description": "Term opening and closing dates, KNEC exam series, CDACC assessment windows, and sports week.",
+      "description": "Term opening and closing dates, TVET CDACC CBET assessment windows, and sports week.",
       "date": "Jan 04, 2026",
       "downloadUrl": "#",
       "code": "ACAD-CAL-2026"
@@ -163,6 +163,10 @@
     {
       "id": "hospitality",
       "label": "Hospitality & Management"
+    },
+    {
+      "id": "health",
+      "label": "Community Health"
     }
   ],
   "allCatalogCourses": [
@@ -173,9 +177,9 @@
       "deptLabel": "ELECTRICAL & ELECTRONICS",
       "title": "Diploma in Electrical & Electronic Engineering (Power Option)",
       "qualificationLevel": "Diploma",
-      "knqfLevel": "KNQF Level 6",
+      "knqfLevel": "CBET Level 6",
       "duration": "3 Years",
-      "examBoard": "TVET CDACC / KNEC",
+      "examBoard": "TVET CDACC",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -184,7 +188,7 @@
       ],
       "minRequirement": "KCSE Mean Grade C- (Minus) with D+ in Mathematics & Physics",
       "practicalRatio": "70% Practical / 30% Theory",
-      "examBoardDetail": "CDACC / KNEC Accredited",
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
       "pathways": "Power Transmission, Substation Automation, Solar Mini-grids, Industrial PLC Systems.",
       "overview": "Advanced engineering programme equipping trainees with comprehensive design, installation, automated control, and testing skills for heavy electrical machinery, renewable solar-wind power grids, programmable logic controllers (PLCs), and high-voltage transmission networks.",
       "modules": [
@@ -200,7 +204,9 @@
         "Industrial Plant Electrical Supervisor",
         "Grid-Tie Solar Installation Project Manager",
         "Power Transmission Maintenance Inspector"
-      ]
+      ],
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
     },
     {
       "id": "electrical-craft",
@@ -209,9 +215,9 @@
       "deptLabel": "ELECTRICAL & ELECTRONICS",
       "title": "Craft Certificate in Electrical & Electronics Engineering",
       "qualificationLevel": "Craft",
-      "knqfLevel": "KNQF Level 5",
+      "knqfLevel": "CBET Level 5",
       "duration": "2 Years",
-      "examBoard": "KNEC / CDACC Approved",
+      "examBoard": "TVET CDACC",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -237,7 +243,10 @@
         "Industrial Maintenance Electrician",
         "Solar PV Installation Specialist",
         "Power Distribution Line Technician"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": ""
     },
     {
       "id": "electrical-artisan",
@@ -246,9 +255,9 @@
       "deptLabel": "ELECTRICAL & ELECTRONICS",
       "title": "Artisan in Electrical Installation & Solar PV",
       "qualificationLevel": "Artisan",
-      "knqfLevel": "KNQF Level 4",
+      "knqfLevel": "CBET Level 4",
       "duration": "1 Year",
-      "examBoard": "NITA / TVET CDACC",
+      "examBoard": "TVET CDACC / NITA",
       "badgeType": "warning",
       "intakes": [
         "Jan",
@@ -271,7 +280,10 @@
         "Rural Solar Home Systems Installer",
         "Appliance Repair Assistant",
         "Independent Electrical Handyman"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 4",
+      "nitaGrade": "NITA Grade III / II"
     },
     {
       "id": "automotive-diploma",
@@ -280,9 +292,9 @@
       "deptLabel": "MECHANICAL & AUTOMOTIVE",
       "title": "Diploma in Automotive Engineering",
       "qualificationLevel": "Diploma",
-      "knqfLevel": "KNQF Level 6",
+      "knqfLevel": "CBET Level 6",
       "duration": "3 Years",
-      "examBoard": "KNEC / CDACC",
+      "examBoard": "TVET CDACC",
       "badgeType": "purple",
       "intakes": [
         "Jan",
@@ -307,7 +319,10 @@
         "Automotive Fleet Service Manager",
         "Motor Vehicle Inspector / Evaluator",
         "Dealership Senior Service Technician"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
     },
     {
       "id": "automotive-craft",
@@ -316,9 +331,9 @@
       "deptLabel": "MECHANICAL & AUTOMOTIVE",
       "title": "Craft Certificate in Motor Vehicle Mechanics",
       "qualificationLevel": "Craft",
-      "knqfLevel": "KNQF Level 5",
+      "knqfLevel": "CBET Level 5",
       "duration": "2 Years",
-      "examBoard": "KNEC / CDACC",
+      "examBoard": "TVET CDACC",
       "badgeType": "purple",
       "intakes": [
         "Jan",
@@ -342,7 +357,10 @@
         "Fleet Maintenance Technician",
         "Workshop Bay Supervisor",
         "Independent Auto Garage Owner"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": ""
     },
     {
       "id": "welding-artisan",
@@ -351,9 +369,9 @@
       "deptLabel": "MECHANICAL & METALLURGY",
       "title": "Artisan in Welding & Fabrication",
       "qualificationLevel": "Artisan",
-      "knqfLevel": "KNQF Level 4",
+      "knqfLevel": "CBET Level 4",
       "duration": "1 Year",
-      "examBoard": "NITA / CDACC",
+      "examBoard": "TVET CDACC / NITA",
       "badgeType": "purple",
       "intakes": [
         "Jan",
@@ -379,7 +397,10 @@
         "Structural Steel Fabricator",
         "Pipeline Welder Assistant",
         "Independent Fabrication Shop Proprietor"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 4",
+      "nitaGrade": "NITA Grade III / II"
     },
     {
       "id": "building-diploma",
@@ -388,9 +409,9 @@
       "deptLabel": "BUILDING & CIVIL",
       "title": "Diploma in Building Technology & Civil Works",
       "qualificationLevel": "Diploma",
-      "knqfLevel": "KNQF Level 6",
+      "knqfLevel": "CBET Level 6",
       "duration": "3 Years",
-      "examBoard": "TVET CDACC / KNEC",
+      "examBoard": "TVET CDACC",
       "badgeType": "warning",
       "intakes": [
         "Jan",
@@ -414,7 +435,10 @@
         "Civil Engineering Assistant Inspector",
         "Quantity Surveying Assistant",
         "Building Project Supervisor"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
     },
     {
       "id": "building-craft",
@@ -423,9 +447,9 @@
       "deptLabel": "BUILDING & CIVIL",
       "title": "Craft Certificate in Building Technology / Masonry",
       "qualificationLevel": "Craft",
-      "knqfLevel": "KNQF Level 5",
+      "knqfLevel": "CBET Level 5",
       "duration": "2 Years",
-      "examBoard": "KNEC / CDACC / NITA",
+      "examBoard": "TVET CDACC / NITA",
       "badgeType": "warning",
       "intakes": [
         "Jan",
@@ -451,7 +475,10 @@
         "Structural Masonry Contractor",
         "Building Materials & Concrete Inspector",
         "CAD Draftsperson & Quantity Estimator"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": "NITA Grade II / I"
     },
     {
       "id": "plumbing-artisan",
@@ -460,9 +487,9 @@
       "deptLabel": "BUILDING SERVICES",
       "title": "Artisan in Plumbing and Pipe Fitting",
       "qualificationLevel": "Artisan",
-      "knqfLevel": "KNQF Level 4",
+      "knqfLevel": "CBET Level 4",
       "duration": "1 Year",
-      "examBoard": "CDACC / NITA",
+      "examBoard": "TVET CDACC / NITA",
       "badgeType": "warning",
       "intakes": [
         "Jan",
@@ -488,7 +515,10 @@
         "Municipal Water & Sewerage Line Technician",
         "Solar Water Heating Installer",
         "Building Maintenance Pipefitter"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 4",
+      "nitaGrade": "NITA Grade III / II"
     },
     {
       "id": "ict-diploma",
@@ -497,9 +527,9 @@
       "deptLabel": "ICT & INFORMATICS",
       "title": "Diploma in Information Communication Technology",
       "qualificationLevel": "Diploma",
-      "knqfLevel": "KNQF Level 6",
+      "knqfLevel": "CBET Level 6",
       "duration": "3 Years",
-      "examBoard": "TVET CDACC / KNEC",
+      "examBoard": "TVET CDACC",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -509,7 +539,7 @@
       "minRequirement": "KCSE Mean Grade C- (Minus)",
       "attachment": "Mandatory 3 Months",
       "practicalRatio": "70% Practical / 30% Theory",
-      "examBoardDetail": "CDACC / KNEC Accredited",
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
       "pathways": "Systems Support, Network Admin, Cloud Infrastructure, Database Analyst.",
       "overview": "Our comprehensive Diploma in Information Communication Technology provides cutting-edge digital training in cloud computing, network engineering, systems administration, modern cybersecurity protocols, and database management.",
       "modules": [
@@ -525,7 +555,9 @@
         "Cloud Infrastructure Support Technician",
         "Enterprise Database Assistant",
         "ICT Technical Support Team Lead"
-      ]
+      ],
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
     },
     {
       "id": "ict-craft",
@@ -534,9 +566,9 @@
       "deptLabel": "ICT & INFORMATICS",
       "title": "Craft Certificate in Information Technology",
       "qualificationLevel": "Craft",
-      "knqfLevel": "KNQF Level 5",
+      "knqfLevel": "CBET Level 5",
       "duration": "2 Years",
-      "examBoard": "KNEC / CDACC",
+      "examBoard": "TVET CDACC",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -560,7 +592,10 @@
         "Network Cable Installation Specialist",
         "Computer Repair & Maintenance Assistant",
         "Digital Cyber Cafe / Bureau Proprietor"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": ""
     },
     {
       "id": "business-diploma",
@@ -569,9 +604,9 @@
       "deptLabel": "BUSINESS & COMMERCE",
       "title": "Diploma in Business Management & Accounting",
       "qualificationLevel": "Diploma",
-      "knqfLevel": "KNQF Level 6",
+      "knqfLevel": "CBET Level 6",
       "duration": "3 Years",
-      "examBoard": "KNEC / CDACC / KASNEB",
+      "examBoard": "TVET CDACC / KASNEB",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -597,7 +632,10 @@
         "Procurement & Inventory Officer",
         "Microfinance Loan Portfolio Officer",
         "Enterprise General Manager"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
     },
     {
       "id": "business-craft",
@@ -606,9 +644,9 @@
       "deptLabel": "BUSINESS & COMMERCE",
       "title": "Craft Certificate in Business Management",
       "qualificationLevel": "Craft",
-      "knqfLevel": "KNQF Level 5",
+      "knqfLevel": "CBET Level 5",
       "duration": "2 Years",
-      "examBoard": "KNEC / CDACC",
+      "examBoard": "TVET CDACC",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -631,7 +669,10 @@
         "Storekeeper / Inventory Clerk",
         "Commercial Sales Representative",
         "Small Business Operator"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": ""
     },
     {
       "id": "agri-diploma",
@@ -640,9 +681,9 @@
       "deptLabel": "AGRICULTURE & APPLIED",
       "title": "Diploma in Sustainable Agriculture & Extension",
       "qualificationLevel": "Diploma",
-      "knqfLevel": "KNQF Level 6",
+      "knqfLevel": "CBET Level 6",
       "duration": "3 Years",
-      "examBoard": "TVET CDACC / KNEC",
+      "examBoard": "TVET CDACC",
       "badgeType": "success",
       "intakes": [
         "Jan",
@@ -665,7 +706,10 @@
         "County Agricultural Extension Officer",
         "Horticultural Greenhouse Agronomist",
         "Agricultural Microfinance Credit Analyst"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
     },
     {
       "id": "agri-certificate",
@@ -674,9 +718,9 @@
       "deptLabel": "AGRICULTURE & BIO-RESOURCES",
       "title": "Certificate in Agriculture & Extension Services",
       "qualificationLevel": "Craft",
-      "knqfLevel": "KNQF Level 5",
+      "knqfLevel": "CBET Level 5",
       "duration": "2 Years",
-      "examBoard": "KNEC / CDACC",
+      "examBoard": "TVET CDACC",
       "badgeType": "success",
       "intakes": [
         "Jan",
@@ -701,7 +745,10 @@
         "Agricultural Cooperative Extension Officer",
         "Horticultural Greenhouse Supervisor",
         "Agro-dealer & Farm Input Consultant"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": ""
     },
     {
       "id": "agri-artisan",
@@ -710,9 +757,9 @@
       "deptLabel": "AGRICULTURE & BIO-RESOURCES",
       "title": "Artisan in Agribusiness & Greenhouse Tech",
       "qualificationLevel": "Artisan",
-      "knqfLevel": "KNQF Level 4",
+      "knqfLevel": "CBET Level 4",
       "duration": "1 Year",
-      "examBoard": "NITA / CDACC",
+      "examBoard": "TVET CDACC / NITA",
       "badgeType": "success",
       "intakes": [
         "Jan",
@@ -735,7 +782,10 @@
         "Commercial Farm Field Assistant",
         "Poultry Unit Supervisor",
         "Independent Commercial Vegetable Grower"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 4",
+      "nitaGrade": "NITA Grade III"
     },
     {
       "id": "hospitality-diploma",
@@ -744,9 +794,9 @@
       "deptLabel": "HOSPITALITY MANAGEMENT",
       "title": "Diploma in Food and Beverage Management",
       "qualificationLevel": "Diploma",
-      "knqfLevel": "KNQF Level 6",
+      "knqfLevel": "CBET Level 6",
       "duration": "3 Years",
-      "examBoard": "TVET CDACC / KNEC",
+      "examBoard": "TVET CDACC",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -770,7 +820,10 @@
         "Executive Sous Chef / Head Caterer",
         "Institutional Dining Services Supervisor",
         "Catering Business & Restaurant Entrepreneur"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
     },
     {
       "id": "hospitality-craft",
@@ -779,9 +832,9 @@
       "deptLabel": "HOSPITALITY MANAGEMENT",
       "title": "Craft Certificate in Catering and Accommodation Operations",
       "qualificationLevel": "Craft",
-      "knqfLevel": "KNQF Level 5",
+      "knqfLevel": "CBET Level 5",
       "duration": "2 Years",
-      "examBoard": "KNEC / CDACC",
+      "examBoard": "TVET CDACC",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -804,7 +857,10 @@
         "Dining Room Captain / Waiter Lead",
         "Hotel Housekeeping Supervisor",
         "Outside Catering & Event Cook"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": ""
     },
     {
       "id": "hospitality-artisan",
@@ -813,9 +869,9 @@
       "deptLabel": "HOSPITALITY MANAGEMENT",
       "title": "Artisan in Food & Beverage Production and Service",
       "qualificationLevel": "Artisan",
-      "knqfLevel": "KNQF Level 4",
+      "knqfLevel": "CBET Level 4",
       "duration": "1 Year",
-      "examBoard": "NITA / CDACC",
+      "examBoard": "TVET CDACC / NITA",
       "badgeType": "info",
       "intakes": [
         "Jan",
@@ -838,7 +894,123 @@
         "Cafe Counter Barista / Attendant",
         "School / Hospital Dining Cook Assistant",
         "Fast Food / Bakery Assistant"
-      ]
+      ],
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "cbetLevel": "CBET Level 4",
+      "nitaGrade": "NITA Grade III"
+    },
+    {
+      "id": "health-diploma",
+      "code": "CHW6101",
+      "department": "health",
+      "deptLabel": "COMMUNITY HEALTH",
+      "title": "Diploma in Community Health (CBET Level 6)",
+      "qualificationLevel": "Diploma",
+      "knqfLevel": "CBET Level 6",
+      "duration": "3 Years",
+      "examBoard": "TVET CDACC",
+      "badgeType": "info",
+      "intakes": [
+        "Jan",
+        "May",
+        "Sept"
+      ],
+      "minRequirement": "KCSE Mean Grade C- (Minus) with D+ in Biology/Biological Sciences",
+      "practicalRatio": "70% Community & Clinical Practicum / 30% Theory",
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "pathways": "Community Health Extension, Public Health Surveillance, NGO Health Programmes, County Health Services.",
+      "overview": "Competency-Based Education and Training (CBET) Level 6 programme preparing community health officers to design, implement, and evaluate primary health care, disease prevention, maternal-child nutrition, WASH interventions, and community-based health information systems.",
+      "modules": [
+        "Basic Units: Communication, Numeracy, Digital Literacy & Employability",
+        "Common Units: Environmental Literacy & Occupational Safety",
+        "Community Health Diagnosis & Epidemiological Surveillance",
+        "Maternal, Newborn, Child Health & Nutrition (MNCH)",
+        "Water, Sanitation, Hygiene (WASH) & Disease Control",
+        "Community Health Strategy, Counselling & Field Practicum"
+      ],
+      "careerOpportunities": [
+        "Community Health Officer (County & Sub-County)",
+        "Public Health & NGO Field Programme Coordinator",
+        "Primary Health Care & WASH Project Officer",
+        "Community Health & Nutrition Extension Supervisor"
+      ],
+      "cbetLevel": "CBET Level 6",
+      "nitaGrade": ""
+    },
+    {
+      "id": "health-certificate",
+      "code": "CHW5101",
+      "department": "health",
+      "deptLabel": "COMMUNITY HEALTH",
+      "title": "Certificate in Community Health (CBET Level 5)",
+      "qualificationLevel": "Craft",
+      "knqfLevel": "CBET Level 5",
+      "duration": "2 Years",
+      "examBoard": "TVET CDACC",
+      "badgeType": "info",
+      "intakes": [
+        "Jan",
+        "May",
+        "Sept"
+      ],
+      "minRequirement": "KCSE Mean Grade D (Plain) or Level 4 Pass",
+      "practicalRatio": "75% Field Practicum & Outreach",
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "pathways": "Community Health Assistant (CHA), Household Health Promotion, Immunization & Nutrition Mobilization.",
+      "overview": "TVET CDACC Level 5 CBET qualification equipping trainees with practical competencies to conduct household health assessments, mobilize communities for immunization and maternal care, promote hygiene and nutrition, and maintain community health unit registers.",
+      "modules": [
+        "Basic & Common Units: Communication, Digital Skills & First Aid",
+        "Community Health Mobilization & Behaviour Change",
+        "Communicable & Non-Communicable Disease Prevention",
+        "Community Nutrition & Maternal-Child Care Support",
+        "Home-Based Care & Referral Linkages",
+        "Supervised Community Health Unit Field Attachment"
+      ],
+      "careerOpportunities": [
+        "Community Health Assistant (CHA)",
+        "NGO Community Health & WASH Mobilizer",
+        "Primary Health Clinic Outreach Assistant",
+        "School & Community Wellness Coordinator"
+      ],
+      "cbetLevel": "CBET Level 5",
+      "nitaGrade": ""
+    },
+    {
+      "id": "health-artisan",
+      "code": "CHW4101",
+      "department": "health",
+      "deptLabel": "COMMUNITY HEALTH",
+      "title": "Community Health Services (CBET Level 4)",
+      "qualificationLevel": "Artisan",
+      "knqfLevel": "CBET Level 4",
+      "duration": "1 Year",
+      "examBoard": "TVET CDACC",
+      "badgeType": "info",
+      "intakes": [
+        "Jan",
+        "May",
+        "Sept"
+      ],
+      "minRequirement": "KCPE Certificate or KCSE Open Entry",
+      "practicalRatio": "80% Community Outreach Practice",
+      "examBoardDetail": "TVET CDACC (CBET Accredited)",
+      "pathways": "Community Health Promoter (CHP), Household Hygiene & First Aid Support, Health Volunteer Lead.",
+      "overview": "Entry-level TVET CDACC Level 4 CBET programme training frontline community health promoters in basic sanitation, household health screening, first aid, malaria/waterborne disease prevention, and health facility referral.",
+      "modules": [
+        "Basic First Aid & Emergency Response",
+        "Household Hygiene, Safe Water & Sanitation",
+        "Community Health Mapping & Basic Record Keeping",
+        "Preventive Health Awareness & Referral Support",
+        "Community Outreach Field Practice"
+      ],
+      "careerOpportunities": [
+        "Certified Community Health Promoter (CHP)",
+        "Community Outreach & Hygiene Assistant",
+        "NGO Relief & Health Support Volunteer",
+        "Caregiver & Home-Based Support Aide"
+      ],
+      "cbetLevel": "CBET Level 4",
+      "nitaGrade": ""
     }
   ],
   "aboutCategories": [
@@ -857,7 +1029,7 @@
     {
       "id": "academic-depts",
       "title": "Academic Departments",
-      "shortDesc": "Accredited faculties delivering TVET CDACC & KNEC practical programmes",
+      "shortDesc": "Accredited faculties delivering TVET CDACC (CBET) practical programmes",
       "color": "#FFA500"
     },
     {
@@ -874,7 +1046,7 @@
       "categoryName": "General Information",
       "title": "Our History",
       "subtitle": "From a Visionary Community Initiative to a Premier National TVET Centre of Excellence",
-      "description": "Loima Technical and Vocational College (LTVC) was established by the Government of Kenya through the Ministry of Education, State Department for Technical and Vocational Training, to address the pressing demand for high-grade technical and vocational skills in Turkana County and the wider Northern Kenyan region.\n\nFounded as a flagship TVET institution under Kenya Vision 2030, the college broke ground with ultra-modern mechanical workshops, electrical laboratories, and ICT infrastructure. Since opening its gates, Loima TVC has transformed from an initial cohort into a thriving multi-disciplinary technical college offering fully accredited Artisan, Craft Certificate, and Diploma qualifications under TVET CDACC, KNEC, and NITA curricula.",
+      "description": "Loima Technical and Vocational College (LTVC) was established by the Government of Kenya through the Ministry of Education, State Department for Technical and Vocational Training, to address the pressing demand for high-grade technical and vocational skills in Turkana County and the wider Northern Kenyan region.\n\nFounded as a flagship TVET institution under Kenya Vision 2030, the college broke ground with ultra-modern mechanical workshops, electrical laboratories, and ICT infrastructure. Since opening its gates, Loima TVC has transformed from an initial cohort into a thriving multi-disciplinary technical college offering fully accredited Artisan, Craft Certificate, and Diploma qualifications under TVET CDACC (CBET) and NITA curricula.",
       "mandates": [
         "Empower Northern Kenya youth with market-demanded hands-on competencies.",
         "Bridge the industrial workforce gap through Competency-Based Education and Training (CBET).",
@@ -910,10 +1082,10 @@
         },
         {
           "url": "College Banner_ Technology and Innovation.webp",
-          "caption": "College banner \u2014 technology and innovation."
+          "caption": "College banner — technology and innovation."
         }
       ],
-      "contactInfo": "Lorugum Campus (~1.5 km off Lodwar\u2013Uganda Road), Loima Sub-County, Turkana County | Email: info@loima.co.ke / principal@loima.co.ke",
+      "contactInfo": "Lorugum Campus (~1.5 km off Lodwar–Uganda Road), Loima Sub-County, Turkana County | Email: info@loima.co.ke / principal@loima.co.ke",
       "actionText": "View Academic Catalog",
       "actionRoute": "courses"
     },
@@ -923,7 +1095,7 @@
       "categoryName": "General Information",
       "title": "Gallery",
       "subtitle": "Vibrant Pictorial Journey Across Workshops, Campus Facilities, and Student Life",
-      "description": "Step inside the daily life of Loima Technical and Vocational College. Our gallery showcases the state-of-the-art training environments where trainees acquire real-world mastery\u2014from heavy welding and fabrication bays to modern computer labs, electrical testing rigs, greenhouse farming, and athletics fields.\n\nWitness our trainees in action as they build prototypes, conduct site surveying, practice culinary arts, and engage in co-curricular competitions.",
+      "description": "Step inside the daily life of Loima Technical and Vocational College. Our gallery showcases the state-of-the-art training environments where trainees acquire real-world mastery—from heavy welding and fabrication bays to modern computer labs, electrical testing rigs, greenhouse farming, and athletics fields.\n\nWitness our trainees in action as they build prototypes, conduct site surveying, practice culinary arts, and engage in co-curricular competitions.",
       "mandates": [
         "Visual documentation of modern industrial workshop equipment in active use.",
         "Highlighting trainee achievements in TVET trade fairs and robotic exhibitions.",
@@ -951,7 +1123,7 @@
       "images": [
         {
           "url": "Bright Workshop Training Room.webp",
-          "caption": "Bright workshop training room \u2014 hands-on industrial skills in action."
+          "caption": "Bright workshop training room — hands-on industrial skills in action."
         },
         {
           "url": "Collaborative Training Room Meeting.webp",
@@ -963,7 +1135,7 @@
         },
         {
           "url": "Desert Campus Under Blue Skies.webp",
-          "caption": "Tuition Block \u2014 lecture halls under clear blue skies."
+          "caption": "Tuition Block — lecture halls under clear blue skies."
         },
         {
           "url": "Focused Office Training Session.webp",
@@ -971,7 +1143,7 @@
         },
         {
           "url": "Loima College Sunlit Facade.webp",
-          "caption": "Administration Block \u2014 main entrance and executive offices."
+          "caption": "Administration Block — main entrance and executive offices."
         },
         {
           "url": "Lomia Technical College Exterior.webp",
@@ -979,7 +1151,7 @@
         },
         {
           "url": "Sunlit Concrete Office Building.webp",
-          "caption": "Tuition Block \u2014 modern classrooms and lecture facilities."
+          "caption": "Tuition Block — modern classrooms and lecture facilities."
         },
         {
           "url": "Sunlit School Building with Covered Walkway.webp",
@@ -996,7 +1168,7 @@
       "categoryName": "General Information",
       "title": "Contact Us",
       "subtitle": "Direct Channels to Our Admissions Desk, Registrar, and Campus Headquarters",
-      "description": "We welcome prospective trainees, parents, guardians, and corporate partners to visit our main campus or reach out through our official direct channels. Our admissions team is on standby to assist with course selection, KUCCPS inter-institutional transfers, hostel bookings, and fee payment arrangements.\n\nOur campus is conveniently situated approximately 1.5 km from Lorugum shopping centre, along the Lodwar\u2013Uganda (Lodwar\u2013Moroto) road, with reliable all-weather access, secure parking, and visitor reception facilities.",
+      "description": "We welcome prospective trainees, parents, guardians, and corporate partners to visit our main campus or reach out through our official direct channels. Our admissions team is on standby to assist with course selection, KUCCPS inter-institutional transfers, hostel bookings, and fee payment arrangements.\n\nOur campus is conveniently situated approximately 1.5 km from Lorugum shopping centre, along the Lodwar–Uganda (Lodwar–Moroto) road, with reliable all-weather access, secure parking, and visitor reception facilities.",
       "mandates": [
         "Prompt response to telephone and WhatsApp admissions enquiries (Mon-Fri 8am-5pm).",
         "Guided campus and workshop walkthrough tours for visiting prospective students.",
@@ -1006,7 +1178,7 @@
       "highlights": [
         {
           "label": "Campus Address",
-          "value": "P.O. Box 517 \u2013 30500, Lodwar (Lorugum Campus)"
+          "value": "P.O. Box 517 – 30500, Lodwar (Lorugum Campus)"
         },
         {
           "label": "Admissions Line",
@@ -1031,7 +1203,7 @@
           "caption": "Customer service desk welcoming parents and new applicants."
         }
       ],
-      "contactInfo": "Postal Address: P.O. Box 517 \u2013 30500, Lodwar | Lorugum, Turkana County | Email: info@loima.co.ke / principal@loima.co.ke",
+      "contactInfo": "Postal Address: P.O. Box 517 – 30500, Lodwar | Lorugum, Turkana County | Email: info@loima.co.ke / principal@loima.co.ke",
       "actionText": "Express Course Enquiry",
       "actionRoute": "home"
     },
@@ -1113,7 +1285,7 @@
       "categoryName": "Administrators",
       "title": "Office of Deputy Principal Academics",
       "subtitle": "Curriculum Implementation, Examination Integrity, and Faculty Development",
-      "description": "The Office of the Deputy Principal (Academics) steers the educational core of the college. This office is tasked with curriculum implementation, timetable coordination, faculty supervision, academic quality audits, and statutory collaboration with examination bodies including TVET CDACC, KNEC, and NITA.\n\nUnder its stewardship, Loima TVC maintains a rigorous Competency-Based Education and Training (CBET) framework that combines 70% practical workshop immersion with 30% theory, ensuring trainees achieve complete occupational competence.",
+      "description": "The Office of the Deputy Principal (Academics) steers the educational core of the college. This office is tasked with curriculum implementation, timetable coordination, faculty supervision, academic quality audits, and statutory collaboration with examination bodies including TVET CDACC (CBET) and NITA.\n\nUnder its stewardship, Loima TVC maintains a rigorous Competency-Based Education and Training (CBET) framework that combines 70% practical workshop immersion with 30% theory, ensuring trainees achieve complete occupational competence.",
       "mandates": [
         "Plan, monitor, and evaluate the delivery of all approved TVET training programs.",
         "Coordinate continuous assessments, internal moderation, and national examination schedules.",
@@ -1167,7 +1339,7 @@
         },
         {
           "label": "Certifications",
-          "value": "KNEC, TVET CDACC, KASNEB"
+          "value": "TVET CDACC (CBET), KASNEB"
         },
         {
           "label": "Attachment Rate",
@@ -1212,7 +1384,7 @@
         },
         {
           "label": "Exam Bodies",
-          "value": "TVET CDACC & KNEC"
+          "value": "TVET CDACC (CBET)"
         },
         {
           "label": "Industry Links",
@@ -1302,7 +1474,7 @@
         },
         {
           "label": "Exam Board",
-          "value": "TVET CDACC & KNEC"
+          "value": "TVET CDACC (CBET)"
         },
         {
           "label": "Field Practicals",
@@ -1329,7 +1501,7 @@
       "categoryName": "Academic Departments",
       "title": "Building & Civil Engineering",
       "subtitle": "Structural Masonry, Plumbing, Architectural Draughting, and Surveying",
-      "description": "The Department of Building & Civil Engineering equips trainees to build Kenya\u2019s critical infrastructure. With outdoor construction yards, surveying gear, and plumbing test installations, trainees gain practical mastery in masonry, architectural design, pipefitting, concrete technology, and road construction.\n\nGraduates gain accreditation through the National Construction Authority (NCA) and secure employment with major construction firms, county governments, and water companies.",
+      "description": "The Department of Building & Civil Engineering equips trainees to build Kenya’s critical infrastructure. With outdoor construction yards, surveying gear, and plumbing test installations, trainees gain practical mastery in masonry, architectural design, pipefitting, concrete technology, and road construction.\n\nGraduates gain accreditation through the National Construction Authority (NCA) and secure employment with major construction firms, county governments, and water companies.",
       "mandates": [
         "Develop skilled craftsmen in structural masonry, bricklaying, and plastering.",
         "Provide practical mastery of residential and municipal plumbing, drainage, and solar water heating.",
@@ -1599,7 +1771,7 @@
       "categoryName": "Non Academic Departments",
       "title": "Performance Contracting Office",
       "subtitle": "Institutional Target Setting, Public Service Evaluation, and Compliance Reporting",
-      "description": "The Performance Contracting Office steers the college\u2019s compliance with the Government of Kenya Performance Contracting guidelines for State Corporations and Tertiary Institutions.\n\nThe office cascades annual ministerial targets to all academic and non-academic departments, monitors quarterly milestone delivery, and prepares statutory performance reports submitted to the Ministry of Education and the Public Service Commission.",
+      "description": "The Performance Contracting Office steers the college’s compliance with the Government of Kenya Performance Contracting guidelines for State Corporations and Tertiary Institutions.\n\nThe office cascades annual ministerial targets to all academic and non-academic departments, monitors quarterly milestone delivery, and prepares statutory performance reports submitted to the Ministry of Education and the Public Service Commission.",
       "mandates": [
         "Negotiate and execute the annual Performance Contract with the Ministry of Education.",
         "Cascade performance deliverables to departments and individual staff workplans.",
@@ -1643,10 +1815,10 @@
       "categoryId": "non-academic-depts",
       "categoryName": "Non Academic Departments",
       "title": "Examinations & Timetabling Office",
-      "subtitle": "National Examination Administration, KNEC/CDACC Registrations, and Schedules",
-      "description": "The Examinations and Timetabling Office is responsible for the scheduling, organization, and administration of all internal and national examinations. The office oversees candidate registration with KNEC, TVET CDACC, and NITA, manages examination secure storage, and supervises assessment rooms.\n\nAdditionally, the office drafts the master teaching and workshop usage timetables each term, ensuring balanced facility utilization across all faculties without scheduling clashes.",
+      "subtitle": "National Examination Administration, TVET CDACC CBET Registrations, and Schedules",
+      "description": "The Examinations and Timetabling Office is responsible for the scheduling, organization, and administration of all internal and national examinations. The office oversees candidate registration with TVET CDACC (CBET) and NITA, manages examination secure storage, and supervises assessment rooms.\n\nAdditionally, the office drafts the master teaching and workshop usage timetables each term, ensuring balanced facility utilization across all faculties without scheduling clashes.",
       "mandates": [
-        "Register all eligible trainees for national KNEC, TVET CDACC, and NITA examinations.",
+        "Register all eligible trainees for national TVET CDACC (CBET) and NITA examinations.",
         "Manage secure handling, printing, and confidential administration of examination papers.",
         "Formulate termly master class and workshop practical timetables.",
         "Facilitate timely release of internal progress records and official national examination results."
@@ -1689,7 +1861,7 @@
       "categoryName": "Non Academic Departments",
       "title": "Research & Innovation Office",
       "subtitle": "Applied Engineering Research, Prototype Incubation, Robotics, and Patenting",
-      "description": "The Research and Innovation Office fosters a culture of discovery, technological ingenuity, and problem-solving at Loima TVC. Trainees and trainers are supported to build practical prototypes that solve local challenges\u2014such as solar water pumps, automated agro-sorters, waste-plastic pavers, and mobile IoT applications.\n\nThe office sponsors trainee participation in regional TVET innovation fairs, scientific conferences, and technology incubation competitions with industry mentors.",
+      "description": "The Research and Innovation Office fosters a culture of discovery, technological ingenuity, and problem-solving at Loima TVC. Trainees and trainers are supported to build practical prototypes that solve local challenges—such as solar water pumps, automated agro-sorters, waste-plastic pavers, and mobile IoT applications.\n\nThe office sponsors trainee participation in regional TVET innovation fairs, scientific conferences, and technology incubation competitions with industry mentors.",
       "mandates": [
         "Promote applied research and engineering prototyping among trainees and faculty.",
         "Organize the annual Loima TVC Trainee Innovation and Science Competition.",

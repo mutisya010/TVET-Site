@@ -2,7 +2,7 @@
 
 This directory contains the production infrastructure and automation files for deploying **Loima Technical & Vocational College (TVET Site)** to a Linux VPS.
 
-The Django 6 backend requires **Python 3.12 or newer**. The deployment script checks installed Python 3 interpreters and selects the highest compatible version. Ubuntu 24.04 includes a suitable system Python; Ubuntu 20.04/22.04 and older Debian releases may need Python 3.12 installed separately before provisioning. You can explicitly select an interpreter with `--python=/path/to/python3.12`.
+The Django 6 backend requires **Python 3.12 or newer** and **PostgreSQL 15 or newer** (or SQLite). The deployment script checks installed Python 3 interpreters and PostgreSQL versions. Ubuntu 24.04 includes suitable default packages; Ubuntu 20.04/22.04 can install PostgreSQL 16 via official PGDG repository.
 
 ---
 
@@ -18,13 +18,13 @@ On a freshly created Linux VPS with Python 3.12 or newer (for example, Ubuntu 24
 
 2. **Run the one-shot installer**:
    ```bash
-   sudo bash scripts/deploy.sh --mode=install --domain=loima.royalsoftwares.co.ke
+   sudo bash scripts/deploy.sh --mode=install --domain=loima-tvc.ac.ke
    ```
    *This automatically installs Python, Node.js, Nginx, PostgreSQL, Certbot, configures systemd, builds the React frontend, seeds the initial college catalog into the database, and prompts you to create the Django admin superuser.*
 
 3. **Configure your domain & SSL**:
    ```bash
-   sudo bash scripts/deploy.sh --mode=https --domain=loima.royalsoftwares.co.ke
+   sudo bash scripts/deploy.sh --mode=https --domain=loima-tvc.ac.ke
    ```
 
 ---

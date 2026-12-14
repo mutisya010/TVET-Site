@@ -71,8 +71,8 @@ export default function FooterSection({ onNavigate, onOpenInquiry, onOpenNotice 
           </Text>
           <View style={styles.ribbonRight}>
             <Text style={styles.ribbonBadge}>• TVETA ACCREDITED</Text>
-            <Text style={styles.ribbonBadge}>• TVET CDACC ASSESSMENT CENTRE</Text>
-            <Text style={styles.ribbonBadge}>• KNEC & NITA ASSESSMENT</Text>
+            <Text style={styles.ribbonBadge}>• TVET CDACC CBET CENTRE</Text>
+            <Text style={styles.ribbonBadge}>• NITA TRADE ASSESSMENT</Text>
           </View>
         </View>
       </View>
@@ -224,7 +224,11 @@ export default function FooterSection({ onNavigate, onOpenInquiry, onOpenNotice 
           </View>
 
           <View style={styles.legalLinks}>
-            <TouchableOpacity className="tvet-footer-link" dataSet={{ class: 'tvet-footer-link' }}>
+            <TouchableOpacity
+              onPress={() => onNavigate && onNavigate('staff-portal')}
+              className="tvet-footer-link"
+              dataSet={{ class: 'tvet-footer-link' }}
+            >
               <Text 
                 style={styles.legalText}
                 // @ts-ignore
@@ -235,7 +239,11 @@ export default function FooterSection({ onNavigate, onOpenInquiry, onOpenNotice 
               </Text>
             </TouchableOpacity>
             <Text style={styles.legalDivider}>•</Text>
-            <TouchableOpacity className="tvet-footer-link" dataSet={{ class: 'tvet-footer-link' }}>
+            <TouchableOpacity
+              onPress={() => onNavigate && onNavigate('staff-portal')}
+              className="tvet-footer-link"
+              dataSet={{ class: 'tvet-footer-link' }}
+            >
               <Text 
                 style={styles.legalText}
                 // @ts-ignore
@@ -246,7 +254,11 @@ export default function FooterSection({ onNavigate, onOpenInquiry, onOpenNotice 
               </Text>
             </TouchableOpacity>
             <Text style={styles.legalDivider}>•</Text>
-            <TouchableOpacity className="tvet-footer-link" dataSet={{ class: 'tvet-footer-link' }}>
+            <TouchableOpacity
+              onPress={() => onNavigate && onNavigate('staff-portal')}
+              className="tvet-footer-link"
+              dataSet={{ class: 'tvet-footer-link' }}
+            >
               <Text 
                 style={styles.legalText}
                 // @ts-ignore

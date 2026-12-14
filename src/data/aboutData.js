@@ -27,7 +27,7 @@ export const aboutCategories = [
   {
     id: 'academic-depts',
     title: 'Academic Departments',
-    shortDesc: 'Accredited faculties delivering TVET CDACC & KNEC practical programmes',
+    shortDesc: 'Accredited faculties delivering TVET CDACC (CBET) practical programmes',
     color: '#FFA500',
   },
   {
@@ -50,7 +50,7 @@ export const aboutItems = [
     subtitle: 'From a Visionary Community Initiative to a Premier National TVET Centre of Excellence',
     description: `Loima Technical and Vocational College (LTVC) was established by the Government of Kenya through the Ministry of Education, State Department for Technical and Vocational Training, to address the pressing demand for high-grade technical and vocational skills in Turkana County and the wider Northern Kenyan region.
 
-Founded as a flagship TVET institution under Kenya Vision 2030, the college broke ground with ultra-modern mechanical workshops, electrical laboratories, and ICT infrastructure. Since opening its gates, Loima TVC has transformed from an initial cohort into a thriving multi-disciplinary technical college offering fully accredited Artisan, Craft Certificate, and Diploma qualifications under TVET CDACC, KNEC, and NITA curricula.`,
+Founded as a flagship TVET institution under Kenya Vision 2030, the college broke ground with ultra-modern mechanical workshops, electrical laboratories, and ICT infrastructure. Since opening its gates, Loima TVC has transformed from an initial cohort into a thriving multi-disciplinary technical college offering fully accredited Artisan, Craft Certificate, and Diploma qualifications under TVET CDACC (CBET) and NITA curricula.`,
     mandates: [
       'Empower Northern Kenya youth with market-demanded hands-on competencies.',
       'Bridge the industrial workforce gap through Competency-Based Education and Training (CBET).',
@@ -178,7 +178,19 @@ Working closely with the Ministry of Education and TVET CDACC, the Principal spe
       { label: 'Direct Oversight', value: 'All Academic & Support Divisions' }
     ],
     images: [],
-    contactInfo: 'Executive Office: principal@loima.co.ke | Helpline: +254 716 189 084 / +254 759 437 978',
+    staff: [
+      {
+        full_name: 'Office of the Principal (Name Placeholder)',
+        role_title: 'Principal & Chief Executive Officer',
+        qualifications: 'M.Ed / B.Tech — TVET Leadership',
+        email: 'principal@loima-tvc.ac.ke',
+        phone: '+254 746 525 252',
+        bio: 'Chief Executive Officer and Secretary to the Board of Governors, leading Loima TVC in delivering TVET CDACC CBET excellence across Turkana and the North Rift.',
+        photo_url: null,
+        is_head: true,
+      },
+    ],
+    contactInfo: 'Executive Office: principal@loima-tvc.ac.ke | Helpline: +254 746 525 252',
     actionText: 'View College Leadership',
     actionRoute: 'home'
   },
@@ -204,7 +216,19 @@ Through proactive maintenance schedules and modern facility management, the offi
       { label: 'Facility Readiness', value: '100% Operational Standards' }
     ],
     images: [],
-    contactInfo: 'Email: dpa@loimatvc.ac.ke | Location: Administration Block, 1st Floor',
+    staff: [
+      {
+        full_name: 'Deputy Principal — Administration (Name Placeholder)',
+        role_title: 'Deputy Principal (Administration)',
+        qualifications: 'MBA / B.Sc — Institutional Management',
+        email: 'dpa@loima-tvc.ac.ke',
+        phone: '+254 746 525 252',
+        bio: 'Oversees human resources, campus infrastructure, procurement, estates, and institutional security.',
+        photo_url: null,
+        is_head: true,
+      },
+    ],
+    contactInfo: 'Email: dpa@loima-tvc.ac.ke | Location: Administration Block, 1st Floor',
     actionText: 'Explore Campus Facilities',
     actionRoute: 'home'
   },
@@ -214,7 +238,7 @@ Through proactive maintenance schedules and modern facility management, the offi
     categoryName: 'Administrators',
     title: 'Office of Deputy Principal Academics',
     subtitle: 'Curriculum Implementation, Examination Integrity, and Faculty Development',
-    description: `The Office of the Deputy Principal (Academics) steers the educational core of the college. This office is tasked with curriculum implementation, timetable coordination, faculty supervision, academic quality audits, and statutory collaboration with examination bodies including TVET CDACC, KNEC, and NITA.
+    description: `The Office of the Deputy Principal (Academics) steers the educational core of the college. This office is tasked with curriculum implementation, timetable coordination, faculty supervision, academic quality audits, and statutory collaboration with examination bodies including TVET CDACC (CBET) and NITA.
 
 Under its stewardship, Loima TVC maintains a rigorous Competency-Based Education and Training (CBET) framework that combines 70% practical workshop immersion with 30% theory, ensuring trainees achieve complete occupational competence.`,
     mandates: [
@@ -225,14 +249,134 @@ Under its stewardship, Loima TVC maintains a rigorous Competency-Based Education
     ],
     highlights: [
       { label: 'Curriculum Model', value: 'CBET (70% Practical)' },
-      { label: 'Examination Partners', value: 'TVET CDACC, KNEC, NITA' },
+      { label: 'Examination Partners', value: 'TVET CDACC (CBET), NITA' },
       { label: 'Departments Overseen', value: '5 Academic Divisions' },
       { label: 'Academic Completion Rate', value: '96.2%' }
     ],
     images: [],
-    contactInfo: 'Email: dpa.academics@loimatvc.ac.ke | Tel: +254 759 437 978',
+    staff: [
+      {
+        full_name: 'Deputy Principal — Academics (Name Placeholder)',
+        role_title: 'Deputy Principal (Academics)',
+        qualifications: 'M.Sc / B.Ed (Tech) — CBET Curriculum',
+        email: 'academics@loima-tvc.ac.ke',
+        phone: '+254 746 525 252',
+        bio: 'Steers CBET curriculum delivery, TVET CDACC assessments, academic quality assurance, and faculty development.',
+        photo_url: null,
+        is_head: true,
+      },
+    ],
+    contactInfo: 'Email: academics@loima-tvc.ac.ke | Tel: +254 746 525 252',
     actionText: 'Explore Accredited Courses',
     actionRoute: 'courses'
+  },
+  {
+    id: 'registrar',
+    categoryId: 'administrators',
+    categoryName: 'Administrators',
+    title: 'Office of the Registrar',
+    subtitle: 'Admissions, Trainee Records, KUCCPS Placement, and Certification',
+    description: `The Office of the Registrar manages student admissions, KUCCPS placements, academic records, registration for TVET CDACC CBET and NITA assessments, and issuance of transcripts and certificates.`,
+    mandates: [
+      'Process January, May, and September intake applications and KUCCPS admissions.',
+      'Maintain accurate trainee academic records, attendance, and progression files.',
+      'Coordinate candidate registration for TVET CDACC and NITA trade assessments.',
+      'Manage graduation clearance and issuance of official academic transcripts.'
+    ],
+    highlights: [
+      { label: 'Core Function', value: 'Admissions & Academic Records' },
+      { label: 'Intakes Managed', value: 'Jan, May & September' },
+      { label: 'Placement Partner', value: 'KUCCPS & Direct Entry' },
+      { label: 'Assessment Body', value: 'TVET CDACC / NITA' }
+    ],
+    images: [],
+    staff: [
+      {
+        full_name: 'Office of the Registrar (Name Placeholder)',
+        role_title: 'College Registrar',
+        qualifications: 'B.Ed / Diploma in Records & Academic Administration',
+        email: 'registrar@loima-tvc.ac.ke',
+        phone: '+254 746 525 252',
+        bio: 'Leads trainee admissions, KUCCPS placement, academic registry, and assessment certification.',
+        photo_url: null,
+        is_head: true,
+      },
+    ],
+    contactInfo: 'Email: registrar@loima-tvc.ac.ke | Helpline: +254 746 525 252',
+    actionText: 'View Admission Downloads',
+    actionRoute: 'downloads'
+  },
+  {
+    id: 'dean-of-students',
+    categoryId: 'administrators',
+    categoryName: 'Administrators',
+    title: 'Office of the Dean of Students',
+    subtitle: 'Trainee Welfare, Accommodation, Counselling, Sports & Student Council',
+    description: `The Office of the Dean of Students champions trainee welfare, student leadership, guidance and counselling, clubs and societies, sports, and inclusive campus life at Loima TVC.`,
+    mandates: [
+      'Support trainee welfare, health, mentorship, and guidance & counselling services.',
+      'Supervise Student Council elections, clubs, cultural events, and regional TVET sports.',
+      'Facilitate county bursary, HELB/HEF, and scholarship welfare inquiries.',
+      'Ensure a safe, inclusive, and supportive campus environment for all trainees.'
+    ],
+    highlights: [
+      { label: 'Focus Area', value: 'Trainee Welfare & Mentorship' },
+      { label: 'Student Governance', value: 'Loima TVC Student Council' },
+      { label: 'Support Services', value: 'Counselling & Bursary Desk' },
+      { label: 'Co-Curricular', value: 'Athletics, Football & Clubs' }
+    ],
+    images: [],
+    staff: [
+      {
+        full_name: 'Dean of Students (Name Placeholder)',
+        role_title: 'Dean of Students',
+        qualifications: 'B.A / M.A Guidance & Counselling',
+        email: 'dean@loima-tvc.ac.ke',
+        phone: '+254 746 525 252',
+        bio: 'Champions trainee welfare, mentorship, student governance, and co-curricular excellence.',
+        photo_url: null,
+        is_head: true,
+      },
+    ],
+    contactInfo: 'Email: dean@loima-tvc.ac.ke | Location: Student Affairs Block',
+    actionText: 'Contact Student Affairs',
+    actionRoute: 'contact'
+  },
+  {
+    id: 'college-administrator',
+    categoryId: 'administrators',
+    categoryName: 'Administrators',
+    title: 'Office of the College Administrator',
+    subtitle: 'Day-to-Day Administration, Procurement Support, Registry & Campus Operations',
+    description: `The Office of the College Administrator coordinates daily administrative workflows, official correspondence, records management, facility scheduling, and support-staff coordination across Loima TVC.`,
+    mandates: [
+      'Coordinate central administrative operations, official correspondence, and board logistics.',
+      'Supervise front-office reception, clerical registry, and campus support services.',
+      'Support procurement, inventory control, and asset register compliance.',
+      'Facilitate stakeholder visits, county liaison, and public service delivery.'
+    ],
+    highlights: [
+      { label: 'Role', value: 'Central Administration' },
+      { label: 'Location', value: 'Administration Block, Ground Floor' },
+      { label: 'Service Hours', value: 'Mon - Fri, 8:00 AM - 5:00 PM' },
+      { label: 'Liaison', value: 'Public & Stakeholder Desk' }
+    ],
+    images: [],
+    staff: [
+      {
+        full_name: 'College Administrator (Name Placeholder)',
+        role_title: 'College Administrator',
+        qualifications: 'B.Com / CPA / Public Administration',
+        email: 'admin@loima-tvc.ac.ke',
+        phone: '+254 746 525 252',
+        bio: 'Coordinates central campus administration, public liaison, and operational support services.',
+        photo_url: null,
+        is_head: true,
+      },
+    ],
+    contactInfo: 'Email: admin@loima-tvc.ac.ke | Helpline: +254 746 525 252',
+    actionText: 'Contact Administration',
+    actionRoute: 'contact'
   },
 
   // ==========================================
@@ -256,7 +400,7 @@ The department offers courses in Information Communication Technology, Business 
     highlights: [
       { label: 'Programs Offered', value: 'Diploma, Craft & Artisan' },
       { label: 'Lab Capacity', value: '40+ High-End Workstations' },
-      { label: 'Certifications', value: 'KNEC, TVET CDACC, KASNEB' },
+      { label: 'Certifications', value: 'TVET CDACC (CBET), KASNEB' },
       { label: 'Attachment Rate', value: '100% Industry Placement' }
     ],
     images: [
@@ -291,7 +435,7 @@ Students gain hands-on expertise in international gastronomy, food safety and hy
     highlights: [
       { label: 'Facilities', value: 'Commercial Training Kitchen & Mock Suite' },
       { label: 'Specializations', value: 'Food & Beverage, Housekeeping, Bakery' },
-      { label: 'Exam Bodies', value: 'TVET CDACC & KNEC' },
+      { label: 'Exam Bodies', value: 'TVET CDACC (CBET)' },
       { label: 'Industry Links', value: 'Leading Hotels & Eco-Lodges' }
     ],
     images: [
@@ -361,7 +505,7 @@ Students receive rigorous training in crop production, livestock husbandry, post
     highlights: [
       { label: 'Demonstration Farm', value: 'Active Greenhouses & Drip Fields' },
       { label: 'Key Programs', value: 'General Agriculture, Agribusiness' },
-      { label: 'Exam Board', value: 'TVET CDACC & KNEC' },
+      { label: 'Exam Board', value: 'TVET CDACC (CBET)' },
       { label: 'Field Practicals', value: 'Daily Hands-On Farm Exposure' }
     ],
     images: [
@@ -632,18 +776,18 @@ The office cascades annual ministerial targets to all academic and non-academic 
     categoryId: 'non-academic-depts',
     categoryName: 'Non Academic Departments',
     title: 'Examinations & Timetabling Office',
-    subtitle: 'National Examination Administration, KNEC/CDACC Registrations, and Schedules',
-    description: `The Examinations and Timetabling Office is responsible for the scheduling, organization, and administration of all internal and national examinations. The office oversees candidate registration with KNEC, TVET CDACC, and NITA, manages examination secure storage, and supervises assessment rooms.
+    subtitle: 'National Assessment Administration, TVET CDACC CBET Registrations, and Schedules',
+    description: `The Examinations and Timetabling Office is responsible for the scheduling, organization, and administration of all internal and national assessments. The office oversees candidate registration with TVET CDACC (CBET) and NITA, manages assessment secure storage, and supervises assessment rooms.
 
 Additionally, the office drafts the master teaching and workshop usage timetables each term, ensuring balanced facility utilization across all faculties without scheduling clashes.`,
     mandates: [
-      'Register all eligible trainees for national KNEC, TVET CDACC, and NITA examinations.',
+      'Register all eligible trainees for national TVET CDACC (CBET) and NITA assessments.',
       'Manage secure handling, printing, and confidential administration of examination papers.',
       'Formulate termly master class and workshop practical timetables.',
       'Facilitate timely release of internal progress records and official national examination results.'
     ],
     highlights: [
-      { label: 'National Exam Bodies', value: 'TVET CDACC, KNEC, NITA' },
+      { label: 'National Assessment Bodies', value: 'TVET CDACC (CBET), NITA' },
       { label: 'Centre Status', value: 'Approved National Exam Centre' },
       { label: 'Timetable Scheduling', value: 'Zero-Clash Algorithm' },
       { label: 'Pass Rate', value: 'High National Performance Average' }

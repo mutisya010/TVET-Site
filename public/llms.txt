@@ -1,0 +1,40 @@
+# Loima Technical and Vocational College (Loima TVC)
+
+> Official website of Loima Technical and Vocational College (Loima TVC) — recognized as one of the best public TVET institutions in Turkana County, the North Rift region, and Kenya, delivering hands-on Competency-Based Education and Training (CBET) under TVET CDACC from its modern campus in Lorugum.
+
+## Accreditation & Registration
+
+- **TVETA Registration**: `TVETA/PUBLIC/TVC/0005/2023`
+- **TVET CDACC Assessment Centre**: `02300008`
+- **Curriculum Framework**: Competency-Based Education and Training (CBET), KNQF Levels 4, 5, and 6
+- **Intakes**: January, May, and September (KUCCPS & direct campus admission)
+- **Funding**: Eligible for Government Capitation, Higher Education Financing (HEF) scholarships, and HELB loans
+
+## Main Pages
+
+- [Home](https://loima-tvc.ac.ke/): College overview, admissions information, and campus highlights.
+- [Courses and Programmes](https://loima-tvc.ac.ke/courses/): TVET CDACC CBET Level 4, 5, and 6 training programmes including Community Health.
+- [About the College](https://loima-tvc.ac.ke/about/): Institutional background, departments, leadership, and facilities.
+- [Downloads](https://loima-tvc.ac.ke/downloads/): Official admission forms, fee structures, and academic calendars.
+- [Contact and Location](https://loima-tvc.ac.ke/contact/): Contact details and campus location in Lorugum, Turkana County.
+
+## Academic Departments & Flagship CDACC/CBET Programmes
+
+- **Community Health**: Diploma in Community Health (CBET Level 6), Certificate in Community Health (CBET Level 5), Community Health Services (CBET Level 4).
+- **Electrical & Solar**: Diploma in Electrical & Electronic Engineering (Power Option), Craft Certificate in Electrical & Electronics Engineering, Artisan in Electrical Installation & Solar PV.
+- **Automotive & Mechanical**: Diploma in Automotive Engineering, Craft Certificate in Motor Vehicle Mechanics, Artisan in Welding & Fabrication.
+- **Building & Civil**: Diploma in Building Technology & Civil Works, Craft Certificate in Building Technology / Masonry, Artisan in Plumbing and Pipe Fitting.
+- **ICT & Business Studies**: Diploma & Craft Certificate in Information Communication Technology, Diploma & Craft Certificate in Business Management.
+- **Agriculture & Applied Sciences**: Diploma & Certificate in Sustainable Agriculture & Extension, Artisan in Agribusiness & Greenhouse Tech.
+- **Hospitality & Management**: Diploma in Food and Beverage Management, Craft Certificate in Catering and Accommodation Operations, Artisan in Food & Beverage Production and Service.
+
+## Full Catalog
+
+- [Full Structured Course Catalog](https://loima-tvc.ac.ke/llms-full.txt): Detailed entry requirements, durations, KNQF levels, and career pathways for every CDACC/CBET course.
+
+## Contact
+
+- Website: https://loima-tvc.ac.ke/
+- Email: info@loima-tvc.ac.ke
+- Admissions Helpline / WhatsApp: +254 746 525 252
+- Location: Lorugum Campus (~1.5 km off Lodwar-Uganda Road), Loima Sub-County, Turkana County, Kenya

@@ -139,7 +139,7 @@ export default function CoursesDropdown({ onSelectCourse, onClose, onViewAllCour
                         <View style={styles.courseRowBottom}>
                           <CheckCircle2 size={11} color="rgba(255, 255, 255, 0.6)" />
                           <Text style={styles.examBoardText}>
-                            {course.examBoard || 'TVET CDACC / KNEC'}
+                            {course.examBoard || 'TVET CDACC (CBET)'}
                           </Text>
                         </View>
                       </TouchableOpacity>

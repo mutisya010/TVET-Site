@@ -43,24 +43,24 @@ export default function StatutoryStandardsSection({ onDownloadFeeSchedule }) {
               <View style={[styles.iconBox, { backgroundColor: colors.orange }]}>
                 <Layers size={18} color={colors.white} />
               </View>
-              <Text style={styles.cardTitle}>KNQF Qualification Levels</Text>
+              <Text style={styles.cardTitle}>CBET Levels & NITA Grades</Text>
             </View>
             <Text style={styles.cardDesc}>
-              The Kenya National Qualifications Framework guarantees seamless progression from artisan certificates to higher diplomas and degrees.
+              Competency-Based Education & Training (CBET) and NITA Trade Test grades guarantee seamless progression from artisan trades to diplomas.
             </Text>
 
             <View style={styles.levelsTable}>
               <View style={styles.levelRow}>
-                <Text style={styles.levelName}>Level 6: Diploma</Text>
-                <Text style={styles.levelDuration}>KNEC/CDACC (2-3 Yrs)</Text>
+                <Text style={styles.levelName}>CBET Level 6 (Diploma)</Text>
+                <Text style={styles.levelDuration}>CDACC CBET (3 Yrs)</Text>
               </View>
               <View style={styles.levelRow}>
-                <Text style={styles.levelName}>Level 5: Craft Cert</Text>
-                <Text style={styles.levelDuration}>1-2 Yrs (KCSE D)</Text>
+                <Text style={styles.levelName}>CBET Level 5 (Certificate)</Text>
+                <Text style={styles.levelDuration}>CDACC / NITA II (2 Yrs)</Text>
               </View>
               <View style={styles.levelRow}>
-                <Text style={styles.levelName}>Level 4: Artisan</Text>
-                <Text style={styles.levelDuration}>Open Entry (1 Yr)</Text>
+                <Text style={styles.levelName}>CBET Level 4 (Artisan)</Text>
+                <Text style={styles.levelDuration}>NITA Grade III (1 Yr)</Text>
               </View>
             </View>
           </View>
@@ -153,13 +153,13 @@ export default function StatutoryStandardsSection({ onDownloadFeeSchedule }) {
 
             <View style={styles.certPills}>
               <View style={styles.certPill}>
-                <Text style={styles.certPillText}>• TVET CDACC: Competency CBET Standards</Text>
+                <Text style={styles.certPillText}>• TVET CDACC: CBET Levels 4, 5 & 6</Text>
               </View>
               <View style={styles.certPill}>
-                <Text style={styles.certPillText}>• KNEC: National Examination Board</Text>
+                <Text style={styles.certPillText}>• NITA: Trade Test Grades III, II & I</Text>
               </View>
               <View style={styles.certPill}>
-                <Text style={styles.certPillText}>• NITA: National Industrial Training & Apprenticeship</Text>
+                <Text style={styles.certPillText}>• TVETA: Accredited Public Training Centre</Text>
               </View>
             </View>
 

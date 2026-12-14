@@ -69,7 +69,7 @@ export default function WhyTrainSection({ onOpenNotice, onOpenInquiry }) {
     },
     {
       title: 'National Certification',
-      text: 'Graduate with nationally and internationally recognized credentials accredited by KNEC and CDACC, and recognized across East Africa.',
+      text: 'Graduate with nationally and internationally recognized Competency-Based (CBET) credentials accredited by TVET CDACC and NITA across East Africa.',
       linkText: 'Accreditation Details',
       icon: Award,
       iconColor: '#2E8B57',

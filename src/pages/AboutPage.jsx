@@ -16,9 +16,13 @@ import {
   ShieldCheck, 
   Award, 
   Building2, 
-  Camera 
+  Camera,
+  User,
+  Mail,
+  Phone
 } from 'lucide-react';
-import { aboutItems } from '../data/aboutData';
+import { aboutItems as fallbackAboutItems } from '../data/aboutData';
+import { fetchDepartments } from '../services/api';
 import { colors, typography } from '../theme/colors';
 import ScrollReveal from '../components/common/ScrollReveal';
 import collegeBannerImg from '../assets/Loima Technical College Façade.webp';
@@ -28,6 +32,32 @@ export default function AboutPage({ initialOptionId = 'our-history', onNavigate,
   const isMobile = width < 960;
 
   const [selectedId, setSelectedId] = useState(initialOptionId);
+  const [liveItems, setLiveItems] = useState(fallbackAboutItems);
+
+  useEffect(() => {
+    let mounted = true;
+    fetchDepartments()
+      .then((data) => {
+        if (!mounted || !Array.isArray(data) || data.length === 0) return;
+        const bySlug = new Map(data.map((d) => [d.slug || d.id, d]));
+        setLiveItems(
+          fallbackAboutItems.map((item) => {
+            const remote = bySlug.get(item.id);
+            if (!remote) return item;
+            return {
+              ...item,
+              staff: Array.isArray(remote.staff) && remote.staff.length > 0 ? remote.staff : item.staff,
+              description: remote.description || item.description,
+              subtitle: remote.subtitle || item.subtitle,
+            };
+          })
+        );
+      })
+      .catch(() => {});
+    return () => {
+      mounted = false;
+    };
+  }, []);
 
   // If initialOptionId changes externally, update selectedId
   useEffect(() => {
@@ -36,11 +66,16 @@ export default function AboutPage({ initialOptionId = 'our-history', onNavigate,
     }
   }, [initialOptionId]);
 
+  const adminOffices = useMemo(
+    () => liveItems.filter((i) => i.categoryId === 'administrators'),
+    [liveItems]
+  );
+
   // Active item details
   const activeItem = useMemo(() => {
-    const found = aboutItems.find((i) => i.id === selectedId);
-    return found || aboutItems[0];
-  }, [selectedId]);
+    const found = liveItems.find((i) => i.id === selectedId);
+    return found || liveItems[0];
+  }, [selectedId, liveItems]);
 
   const handleActionClick = () => {
     if (activeItem.actionRoute === 'courses') {
@@ -109,7 +144,7 @@ export default function AboutPage({ initialOptionId = 'our-history', onNavigate,
                   </View>
                   <View style={styles.bannerBadgeItem}>
                     <Award size={14} color={colors.orange} />
-                    <Text style={styles.bannerBadgeText}>KNQF Levels 4, 5 & 6</Text>
+                    <Text style={styles.bannerBadgeText}>CBET Levels 4, 5 & 6</Text>
                   </View>
                   <View style={styles.bannerBadgeItem}>
                     <CheckCircle2 size={14} color={colors.orange} />
@@ -169,6 +204,80 @@ export default function AboutPage({ initialOptionId = 'our-history', onNavigate,
             <Text style={styles.detailTitle}>{activeItem.title}</Text>
             <Text style={styles.detailSubtitle}>{activeItem.subtitle}</Text>
           </View>
+
+          {/* Administrators Quick Switcher */}
+          {activeItem.categoryId === 'administrators' && adminOffices.length > 0 && (
+            <View style={styles.adminSwitcherRow}>
+              {adminOffices.map((office) => {
+                const isCurrent = office.id === activeItem.id;
+                const shortLabel = office.title
+                  .replace('Office of the ', '')
+                  .replace('Office of ', '');
+                return (
+                  <TouchableOpacity
+                    key={office.id}
+                    style={[styles.adminTab, isCurrent && styles.adminTabActive]}
+                    onPress={() => setSelectedId(office.id)}
+                    activeOpacity={0.8}
+                    className="tvet-clickable"
+                    dataSet={{ class: 'tvet-clickable' }}
+                  >
+                    <Text style={[styles.adminTabText, isCurrent && styles.adminTabTextActive]}>
+                      {shortLabel}
+                    </Text>
+                  </TouchableOpacity>
+                );
+              })}
+            </View>
+          )}
+
+          {/* Leadership / Office Holder Profile Card(s) */}
+          {Array.isArray(activeItem.staff) && activeItem.staff.length > 0 && (
+            <View style={styles.leadershipGrid}>
+              {activeItem.staff.map((leader, idx) => (
+                <View key={leader.id || idx} style={[styles.leaderCard, isMobile && styles.leaderCardMobile]}>
+                  <View style={styles.leaderPhotoWrap}>
+                    {leader.photo_url ? (
+                      <Image
+                        source={{ uri: leader.photo_url }}
+                        style={styles.leaderPhoto}
+                        resizeMode="cover"
+                      />
+                    ) : (
+                      <View style={styles.leaderPhotoPlaceholder}>
+                        <User size={38} color="#2E8B57" />
+                        <Text style={styles.leaderPlaceholderLabel}>Photo</Text>
+                      </View>
+                    )}
+                  </View>
+                  <View style={styles.leaderInfo}>
+                    <Text style={styles.leaderRole}>{leader.role_title}</Text>
+                    <Text style={styles.leaderName}>{leader.full_name}</Text>
+                    {leader.qualifications ? (
+                      <Text style={styles.leaderQuals}>{leader.qualifications}</Text>
+                    ) : null}
+                    {leader.bio ? (
+                      <Text style={styles.leaderBio}>{leader.bio}</Text>
+                    ) : null}
+                    <View style={styles.leaderContactRow}>
+                      {leader.email ? (
+                        <View style={styles.leaderContactItem}>
+                          <Mail size={13} color={colors.green} />
+                          <Text style={styles.leaderContactText}>{leader.email}</Text>
+                        </View>
+                      ) : null}
+                      {leader.phone ? (
+                        <View style={styles.leaderContactItem}>
+                          <Phone size={13} color={colors.orange} />
+                          <Text style={styles.leaderContactText}>{leader.phone}</Text>
+                        </View>
+                      ) : null}
+                    </View>
+                  </View>
+                </View>
+              ))}
+            </View>
+          )}
 
           {/* Photo Gallery Grid with Captions (Rendered only if images exist) */}
           {activeItem.images && activeItem.images.length > 0 && (
@@ -725,6 +834,121 @@ const styles = StyleSheet.create({
     fontWeight: '800',
     color: colors.white,
     fontFamily: typography.labelFont,
+  },
+  adminSwitcherRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 8,
+    marginBottom: 20,
+  },
+  adminTab: {
+    paddingHorizontal: 14,
+    paddingVertical: 8,
+    borderRadius: 20,
+    backgroundColor: '#F1F5F9',
+    borderWidth: 1,
+    borderColor: '#CBD5E1',
+  },
+  adminTabActive: {
+    backgroundColor: '#14462E',
+    borderColor: '#14462E',
+  },
+  adminTabText: {
+    fontSize: 12.5,
+    fontWeight: '700',
+    color: '#334155',
+  },
+  adminTabTextActive: {
+    color: '#FFFFFF',
+  },
+  leadershipGrid: {
+    gap: 16,
+    marginBottom: 24,
+  },
+  leaderCard: {
+    flexDirection: 'row',
+    gap: 20,
+    padding: 20,
+    borderRadius: 12,
+    backgroundColor: '#F8FAFC',
+    borderWidth: 1,
+    borderColor: '#CBD5E1',
+    alignItems: 'center',
+  },
+  leaderCardMobile: {
+    flexDirection: 'column',
+    alignItems: 'flex-start',
+  },
+  leaderPhotoWrap: {
+    width: 112,
+    height: 112,
+    borderRadius: 56,
+    overflow: 'hidden',
+    borderWidth: 3,
+    borderColor: '#2E8B57',
+    backgroundColor: '#E2E8F0',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  leaderPhoto: {
+    width: 112,
+    height: 112,
+  },
+  leaderPhotoPlaceholder: {
+    width: 112,
+    height: 112,
+    backgroundColor: '#ECFDF5',
+    justifyContent: 'center',
+    alignItems: 'center',
+    gap: 4,
+  },
+  leaderPlaceholderLabel: {
+    fontSize: 11,
+    fontWeight: '700',
+    color: '#14462E',
+  },
+  leaderInfo: {
+    flex: 1,
+    gap: 5,
+  },
+  leaderRole: {
+    fontSize: 12,
+    fontWeight: '800',
+    color: '#D97706',
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
+  },
+  leaderName: {
+    fontSize: 20,
+    fontWeight: '800',
+    color: '#0F172A',
+  },
+  leaderQuals: {
+    fontSize: 13,
+    fontWeight: '600',
+    color: '#14462E',
+  },
+  leaderBio: {
+    fontSize: 13.5,
+    lineHeight: 20,
+    color: '#475569',
+    marginTop: 2,
+  },
+  leaderContactRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 16,
+    marginTop: 6,
+  },
+  leaderContactItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  leaderContactText: {
+    fontSize: 12.5,
+    fontWeight: '600',
+    color: '#334155',
   },
 });
 

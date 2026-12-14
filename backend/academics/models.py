@@ -19,10 +19,10 @@ class AcademicDepartment(models.Model):
 
 class Program(models.Model):
     QUALIFICATION_CHOICES = [
-        ('Artisan', 'Artisan Certificate (KNQF Level 4)'),
-        ('Certificate', 'Craft Certificate (KNQF Level 5)'),
-        ('Diploma', 'Diploma (KNQF Level 6)'),
-        ('Higher Diploma', 'Higher Diploma (KNQF Level 7)'),
+        ('Artisan', 'Artisan Certificate (CBET Level 4)'),
+        ('Certificate', 'Craft Certificate (CBET Level 5)'),
+        ('Diploma', 'Diploma (CBET Level 6)'),
+        ('Higher Diploma', 'Higher Diploma (CBET Level 7)'),
         ('Short Course', 'Professional Short Course'),
     ]
 
@@ -35,10 +35,11 @@ class Program(models.Model):
     code = models.CharField(max_length=50, help_text="e.g. EEE6101")
     title = models.CharField(max_length=255)
     qualification_level = models.CharField(max_length=60, default='Diploma')
-    knqf_level = models.CharField(max_length=60, default='KNQF Level 6')
+    knqf_level = models.CharField(max_length=60, default='CBET Level 6', help_text="CBET Level (e.g. CBET Level 6)")
+    nita_grade = models.CharField(max_length=80, blank=True, default='', help_text="e.g. NITA Grade III / II (where applicable)")
     duration = models.CharField(max_length=60, default='3 Years')
-    exam_board = models.CharField(max_length=100, default='TVET CDACC / KNEC')
-    exam_board_detail = models.CharField(max_length=150, blank=True, default='CDACC / KNEC Accredited')
+    exam_board = models.CharField(max_length=100, default='TVET CDACC')
+    exam_board_detail = models.CharField(max_length=150, blank=True, default='TVET CDACC (CBET Accredited)')
     badge_type = models.CharField(max_length=30, blank=True, default='info')
     
     # Intakes (stored as JSON array, e.g. ["Jan", "May", "Sept"])

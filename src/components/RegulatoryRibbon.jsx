@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { View, Text, StyleSheet, useWindowDimensions } from 'react-native';
 import { ShieldCheck } from 'lucide-react';
 import { colors, typography } from '../theme/colors';
@@ -10,7 +10,7 @@ export default function RegulatoryRibbon() {
   const accreditors = [
     'TVETA REG: TVETA/PUBLIC/TVC/0005/2023',
     'CDACC ASSESSMENT CENTRE: 02300008',
-    'KNEC EXAMINATION CENTRE',
+    'CBET COMPETENCY CURRICULA',
     'NITA CERTIFIED TRADES',
     'KUCCPS & HEF/HELB FUNDING',
   ];

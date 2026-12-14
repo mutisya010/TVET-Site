@@ -195,13 +195,14 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenInquiry
                   <ArrowRight size={15} color={colors.white} />
                 </TouchableOpacity>
 
-                {/* Profile Avatar Icon */}
+                {/* Profile Avatar Icon (Staff Portal) */}
                 <TouchableOpacity 
                   style={styles.userAvatarBtn}
-                  onPress={() => alert('Loima TVC Trainee & Staff Portal')}
+                  onPress={() => onNavigate && onNavigate('staff-portal')}
                   activeOpacity={0.8}
                   className="tvet-avatar-btn"
                   dataSet={{ class: 'tvet-avatar-btn' }}
+                  accessibilityLabel="Open Staff & Management Portal"
                 >
                   <User size={16} color={colors.textPrimary} />
                 </TouchableOpacity>

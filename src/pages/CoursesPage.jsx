@@ -70,13 +70,14 @@ export default function CoursesPage({ onViewCourseDetails, onApplyCourse, onStar
     { id: 'ict-business', label: 'ICT & Business' },
     { id: 'agriculture', label: 'Agriculture' },
     { id: 'hospitality', label: 'Hospitality' },
+    { id: 'health', label: 'Community Health' },
   ];
 
   const levelList = [
     { id: 'all', label: 'All Qualifications' },
-    { id: 'diploma', label: 'Diploma (Level 6)' },
-    { id: 'craft', label: 'Craft Cert (Level 5)' },
-    { id: 'artisan', label: 'Artisan (Level 4)' },
+    { id: 'diploma', label: 'CBET Level 6 (Diploma)' },
+    { id: 'craft', label: 'CBET Level 5 (Certificate)' },
+    { id: 'artisan', label: 'CBET Level 4 (Artisan)' },
   ];
 
   const intakeList = [

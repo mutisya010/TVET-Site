@@ -10,6 +10,8 @@ class ProgramSerializer(serializers.ModelSerializer):
     deptLabel = serializers.CharField(source='department_label', read_only=True)
     qualificationLevel = serializers.CharField(source='qualification_level', read_only=True)
     knqfLevel = serializers.CharField(source='knqf_level', read_only=True)
+    cbetLevel = serializers.CharField(source='knqf_level', read_only=True)
+    nitaGrade = serializers.CharField(source='nita_grade', read_only=True)
     examBoard = serializers.CharField(source='exam_board', read_only=True)
     examBoardDetail = serializers.CharField(source='exam_board_detail', read_only=True)
     badgeType = serializers.CharField(source='badge_type', read_only=True)
@@ -32,6 +34,9 @@ class ProgramSerializer(serializers.ModelSerializer):
             'qualificationLevel',
             'knqf_level',
             'knqfLevel',
+            'cbetLevel',
+            'nita_grade',
+            'nitaGrade',
             'duration',
             'exam_board',
             'examBoard',

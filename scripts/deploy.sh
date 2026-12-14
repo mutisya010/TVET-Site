@@ -471,6 +471,18 @@ check_database_connectivity() {
         fi
     fi
 
+    if command -v psql >/dev/null 2>&1; then
+        local pg_major
+        pg_major=$(sudo -u postgres psql -p "${DB_PORT:-5432}" -tAc "SHOW server_version;" 2>/dev/null | cut -d. -f1)
+        if [ -z "$pg_major" ]; then
+            pg_major=$(psql -V 2>/dev/null | awk '{print $3}' | cut -d. -f1)
+        fi
+        if [[ -n "$pg_major" && "$pg_major" =~ ^[0-9]+$ ]] && [ "$pg_major" -lt 15 ]; then
+            log_error "PostgreSQL $pg_major is currently active on port ${DB_PORT:-5432}. Django 6 requires PostgreSQL 15 or later."
+            log_error "If PostgreSQL 16 is running on port 5433, set DB_PORT=\"5433\" in /etc/tvet-site/tvet.env."
+        fi
+    fi
+
     if command -v pg_isready >/dev/null 2>&1; then
         if pg_isready -h "$DB_HOST" -p "$DB_PORT" -q 2>/dev/null; then
             log_success "PostgreSQL server at $DB_HOST:$DB_PORT is accepting connections."
@@ -939,8 +951,24 @@ install_full_stack() {
         curl wget git rsync ufw build-essential \
         python3 python3-pip python3-venv python3-dev \
         libpq-dev libjpeg-dev zlib1g-dev \
-        nginx postgresql postgresql-contrib \
-        certbot python3-certbot-nginx
+        nginx certbot python3-certbot-nginx
+
+    # Ensure PostgreSQL 16+ is installed via official PGDG repository (Django 6 requires PG 15+)
+    if ! command -v psql >/dev/null 2>&1 || [ "$(psql -V | awk '{print $3}' | cut -d. -f1)" -lt 15 ]; then
+        log_info "Configuring official PostgreSQL APT repository for PostgreSQL 16..."
+        install -d /etc/apt/keyrings
+        curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmor -o /etc/apt/keyrings/postgresql.gpg 2>/dev/null || true
+        echo "deb [signed-by=/etc/apt/keyrings/postgresql.gpg] http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list
+        apt-get update -y -q
+        apt-get install -y -q postgresql-16 postgresql-contrib-16
+        # Align port 5432 if an older cluster exists
+        if command -v pg_lsclusters >/dev/null 2>&1 && pg_lsclusters | grep -q '16.*5433'; then
+            pg_dropcluster 12 main --stop 2>/dev/null || true
+            pg_dropcluster 16 main --stop 2>/dev/null || true
+            pg_createcluster --port 5432 16 main --start 2>/dev/null || true
+            systemctl restart postgresql
+        fi
+    fi
 
     resolve_python_bin
     log_info "Provisioning will use Python $("$PYTHON_BIN" --version 2>&1 | awk '{print $2}') from $PYTHON_BIN."
@@ -964,10 +992,10 @@ install_full_stack() {
     load_environment
 
     if [[ "$DB_ENGINE" == *"postgresql"* ]]; then
-        log_info "Configuring PostgreSQL user [$DB_USER] and database [$DB_NAME]..."
-        sudo -u postgres psql -c "CREATE USER \"$DB_USER\" WITH PASSWORD '$DB_PASSWORD';" 2>/dev/null || true
-        sudo -u postgres psql -c "CREATE DATABASE \"$DB_NAME\" OWNER \"$DB_USER\";" 2>/dev/null || true
-        sudo -u postgres psql -c "GRANT ALL PRIVILEGES ON DATABASE \"$DB_NAME\" TO \"$DB_USER\";" 2>/dev/null || true
+        log_info "Configuring PostgreSQL user [$DB_USER] and database [$DB_NAME] on port [${DB_PORT:-5432}]..."
+        sudo -u postgres psql -p "${DB_PORT:-5432}" -c "CREATE USER \"$DB_USER\" WITH PASSWORD '$DB_PASSWORD';" 2>/dev/null || true
+        sudo -u postgres psql -p "${DB_PORT:-5432}" -c "CREATE DATABASE \"$DB_NAME\" OWNER \"$DB_USER\";" 2>/dev/null || true
+        sudo -u postgres psql -p "${DB_PORT:-5432}" -c "GRANT ALL PRIVILEGES ON DATABASE \"$DB_NAME\" TO \"$DB_USER\";" 2>/dev/null || true
     fi
 
     deploy_backend

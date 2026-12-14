@@ -1,4 +1,4 @@
-﻿export const downloadCategories = [
+export const downloadCategories = [
   { id: 'all', label: 'All Documents' },
   { id: 'application', label: 'Application Forms' },
   { id: 'fees', label: 'Fee Structures' },
@@ -69,7 +69,7 @@ export const downloadsData = [
     format: 'PDF',
     size: '180 KB',
     title: 'Academic Year Calendar & Intake Schedule',
-    description: 'Term opening and closing dates, KNEC exam series, CDACC assessment windows, and sports week.',
+    description: 'Term opening and closing dates, TVET CDACC CBET assessment windows, and sports week.',
     date: 'Jan 04, 2026',
     downloadUrl: '#',
     code: 'ACAD-CAL-2026',
